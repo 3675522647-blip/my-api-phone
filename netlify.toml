@@ -1,0 +1,6 @@
+# Static site: no Node.js/npm build is needed.
+# tools/build.py bundles the CSS into all.css and the JS into bundle.json,
+# then tools/stage.py copies only the files the site serves into dist/.
+[build]
+  command = "python3 tools/build.py && python3 tools/stage.py"
+  publish = "dist"
